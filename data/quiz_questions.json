@@ -1,0 +1,23 @@
+{
+  "Python": [
+    {"question": "Tipe data Python mana yang menyimpan pasangan kunci dan nilai?", "options": ["list", "tuple", "dict", "set"], "answer": 2, "explanation": "dict menyimpan data sebagai pasangan key-value."},
+    {"question": "Apa keluaran dari len([3, 5, 7])?", "options": ["2", "3", "7", "15"], "answer": 1, "explanation": "List tersebut mempunyai tiga elemen."},
+    {"question": "Kata kunci untuk mendefinisikan fungsi di Python adalah...", "options": ["function", "define", "func", "def"], "answer": 3, "explanation": "Fungsi Python dideklarasikan dengan kata kunci def."},
+    {"question": "Struktur mana yang digunakan untuk menangani pengecualian?", "options": ["if/else", "try/except", "for/in", "with/as"], "answer": 1, "explanation": "try/except menangkap dan menangani exception."},
+    {"question": "Ekspresi list comprehension yang menghasilkan kuadrat 0 sampai 2 adalah...", "options": ["[x * x for x in range(3)]", "{x * x in range(3)}", "(x for x in 3)", "[x for x * x in 3]"], "answer": 0, "explanation": "List comprehension menempatkan ekspresi sebelum klausa for."}
+  ],
+  "Database": [
+    {"question": "Apa kegunaan primary key dalam tabel?", "options": ["Mengenkripsi tabel", "Mengidentifikasi baris secara unik", "Mengurutkan semua kolom", "Menghapus duplikasi otomatis"], "answer": 1, "explanation": "Primary key menjadi identitas unik setiap record."},
+    {"question": "Perintah SQL untuk membaca data adalah...", "options": ["SELECT", "UPDATE", "INSERT", "ALTER"], "answer": 0, "explanation": "SELECT mengambil data dari satu atau beberapa tabel."},
+    {"question": "Foreign key biasanya digunakan untuk...", "options": ["Menghubungkan tabel terkait", "Menyimpan gambar", "Mempercepat semua query otomatis", "Mengganti nama database"], "answer": 0, "explanation": "Foreign key menjaga relasi dan integritas referensial antar tabel."},
+    {"question": "Manakah contoh operasi yang mengubah nilai kolom pada record?", "options": ["CREATE", "UPDATE", "SELECT", "DESCRIBE"], "answer": 1, "explanation": "UPDATE mengubah satu atau lebih baris yang cocok dengan kondisi."},
+    {"question": "Mengapa aplikasi sebaiknya menggunakan parameterized query?", "options": ["Agar gambar lebih tajam", "Mengurangi risiko SQL injection", "Untuk menghapus indeks", "Agar password tersimpan teks biasa"], "answer": 1, "explanation": "Parameter memisahkan input dari struktur query dan membantu mencegah SQL injection."}
+  ],
+  "Artificial Intelligence": [
+    {"question": "Apa tujuan umum supervised learning?", "options": ["Belajar dari contoh berlabel", "Menghapus semua data", "Mengurutkan file sistem", "Membangun kabel jaringan"], "answer": 0, "explanation": "Supervised learning mempelajari hubungan input dan label target dari contoh berlabel."},
+    {"question": "Apa yang dimaksud overfitting?", "options": ["Model gagal membaca file", "Model terlalu cocok pada data latih dan kurang menggeneralisasi", "Data tidak memiliki kolom", "Proses menyimpan checkpoint"], "answer": 1, "explanation": "Model overfit menangkap detail/noise data latih dan performanya dapat turun pada data baru."},
+    {"question": "Dataset validasi umumnya digunakan untuk...", "options": ["Memilih konfigurasi model", "Mengganti semua label", "Mengenkripsi model", "Menghapus data uji"], "answer": 0, "explanation": "Data validasi membantu memilih hyperparameter dan membandingkan model selama pengembangan."},
+    {"question": "Manakah contoh tugas klasifikasi?", "options": ["Memprediksi harga rumah", "Mengelompokkan email sebagai spam atau bukan", "Menghitung jarak", "Mengurutkan angka"], "answer": 1, "explanation": "Klasifikasi memprediksi label kategori, misalnya spam atau bukan spam."},
+    {"question": "Apa fungsi prompt pada model generatif?", "options": ["Memberikan instruksi atau konteks kepada model", "Mengganti kartu grafis", "Menghapus bobot model", "Menyimpan database"], "answer": 0, "explanation": "Prompt memberi instruksi dan konteks untuk membentuk respons model generatif."}
+  ]
+}
